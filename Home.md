@@ -1,1 +1,1 @@
-Welcome to the pawn-editor wiki!
+Welcome to the Pawn Editor wiki!
